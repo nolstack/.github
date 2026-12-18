@@ -5,4 +5,4 @@
   </picture>
 </p>
 
-<p align="center">Open-source Go libraries and developer tools, built from zero.</p>
+<p align="center">Open-source developer tools, built from zero.</p>
